@@ -44,8 +44,7 @@ result of a device reset or as it is woken up from a sleep state. At this time G
 and their values act to select the SPI mode.
 
 ## Transaction formats of the SPI interface
-
-![SPI Read and Write Transactions](https://imgur.com/Tjwpj7j)
+![SPI Read and Write Transactions](https://i.imgur.com/Tjwpj7j.png)
 
 ## Interrupts
 The DW1000 can be configured to assert its IRQ pin on the occurrence of one or more status events. The
@@ -66,7 +65,7 @@ modes .
 
 # Message transmission. Chapter 3.
 The transmission of data frames is one of the basic functions of the DW1000 transceiver.
-![Transmission payload](https://imgur.com/Yr0JtEf)
+[Transmission payload](https://imgur.com/Yr0JtEf)
 
 # Message Reception. Chapter 4.
 The reception of a frame is enabled by a host request or by an automatic re-enabling of the receiver. The
