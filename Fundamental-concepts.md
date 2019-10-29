@@ -65,7 +65,7 @@ modes .
 
 # Message transmission. Chapter 3.
 The transmission of data frames is one of the basic functions of the DW1000 transceiver.
-[Transmission payload](https://imgur.com/Yr0JtEf)
+![Transmission payload](https://imgur.com/Yr0JtEf.png)
 
 # Message Reception. Chapter 4.
 The reception of a frame is enabled by a host request or by an automatic re-enabling of the receiver. The
