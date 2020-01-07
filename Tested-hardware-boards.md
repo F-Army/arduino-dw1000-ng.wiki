@@ -50,3 +50,5 @@ This is the guide to use Blue Pill with Arduino environment --> [BluPill - Ardui
 | PA0 | 3 - RST |
 
 <img src="https://cdn.instructables.com/F55/91A4/J4IQ2942/F5591A4J4IQ2942.LARGE.jpg?auto=webp&&frame=1&fit=bounds" width="600">
+
+Could be useful to take a look at the [TREK1000 schematic diagram](https://drive.google.com/file/d/1skdC4pniuwIHSjJKBe7PbG8mAMfz7npl/view?usp=sharing)
