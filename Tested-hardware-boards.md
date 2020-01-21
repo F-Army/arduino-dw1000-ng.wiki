@@ -26,14 +26,14 @@ The list of hardware boards tested by us or the community.
 
 ![NODEMCU 1.0](https://programarfacil.com/wp-content/uploads/2017/03/nodemcu_pineado.png)
 
-# FemtoBeacon ESP32 LPS (ESP32-D2WD chip, HSPI peripheral)
+# FemtoBeacon ESP32 LPS (ESP32-PICO-D4 chip, HSPI peripheral)
 
 | _FemtoBeacon_  |   _DW1000_   |
 |----------|:-------------:|
-| 18 | CLK |
-| 19 | MOSI |
-| 23 | MISO |
-| 18 | CS |
+| 14 | CLK |
+| 12 | MISO |
+| 13 | MOSI |
+| 18 | CS (DECAWAVE) |
 
 <img src="https://i.imgur.com/G7fYFuc.png" width="400">
 
