@@ -52,3 +52,18 @@ This is the guide to use Blue Pill with Arduino environment --> [BluPill - Ardui
 <img src="https://cdn.instructables.com/F55/91A4/J4IQ2942/F5591A4J4IQ2942.LARGE.jpg?auto=webp&&frame=1&fit=bounds" width="600">
 
 Could be useful to take a look at the [TREK1000 schematic diagram](https://drive.google.com/file/d/1skdC4pniuwIHSjJKBe7PbG8mAMfz7npl/view?usp=sharing)
+
+# Teensy 4.0 & 4.1
+
+| _TEENSY_  |   _DWM1000_   | Note |
+|----------|:-------------:|:-----:|
+| 10 | CS | |
+| 11 | MOSI | |
+| 12 | MISO | |
+| 13 | CLK | |
+| 2 | IRQ | |
+| 9 | RST | 10Kohm pull-down |
+
+<img src="https://user-images.githubusercontent.com/68801580/97586075-23ea2d00-19fa-11eb-97bb-a06598353eaa.jpeg?auto=webp&&frame=1&fit=bounds" width="400">
+
+used [breakout for dwm1000](https://fr.aliexpress.com/item/32847501125.html?gps-id=pcStoreJustForYou&scm=1007.23125.137358.0&scm_id=1007.23125.137358.0&scm-url=1007.23125.137358.0&pvid=dddc8fff-7c31-4b90-832c-6a1cc95f0578&spm=a2g0o.store_home.smartJustForYou_828534472.0).
