@@ -53,6 +53,11 @@ This is the guide to use Blue Pill with Arduino environment --> [BluPill - Ardui
 
 Could be useful to take a look at the [TREK1000 schematic diagram](https://drive.google.com/file/d/1skdC4pniuwIHSjJKBe7PbG8mAMfz7npl/view?usp=sharing)
 
+# STM32G431
+Shield from @kromash --> https://github.com/kromash/stm32-dwm1000-shield
+
+<img src="https://raw.githubusercontent.com/kromash/stm32-dwm1000-shield/main/images/dwm1000-shield-3d.png?auto=webp&&frame=1&fit=bounds" width="600">
+
 # Teensy 4.0 & 4.1
 
 | _TEENSY_  |   _DWM1000_   | Note |
